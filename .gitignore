@@ -1,0 +1,28 @@
+# Document folders
+documents/
+master/
+evidence/
+highchart/
+Form/
+Material Spec/
+
+# File types
+*.pdf
+*.xlsx
+*.xls
+*.doc
+*.docx
+*.zip
+*.log
+*.odt
+
+# System
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+
+# Cache
+cache/
+email_debug_log.txt
